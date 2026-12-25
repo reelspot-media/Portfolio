@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#bd899c">
+
+<title>Reel Spot | Wedding Content Creation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+ --rose:#bd899c;
+ --rose-dark:#986477;
+ --ink:#211b1e;
+ --muted:#796d72;
+ --cream:#faf7f6;
+ --white:#fff;
+}
+
+* {
+ box-sizing:border-box;
+ margin:0;
+ padding:0;
+}
+
+html {
+ scroll-behavior:smooth;
+}
+
+body {
+ background:var(--cream);
+ color:var(--ink);
+ font-family:"DM Sans",sans-serif;
+ overflow-x:hidden;
+}
+
+a {
+ text-decoration:none;
+ color:inherit;
+}
+
+button,
+input,
+textarea,
+select {
+ font-family:inherit;
+}
+
+.container {
+ width:90%;
+ max-width:1180px;
+ margin:auto;
+}
+
+/* NAVBAR */
+
+header {
+ height:86px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ position:absolute;
+ z-index:100;
+ top:0;
+ width:100%;
+ color:white;
+ border-bottom:1px solid #ffffff25;
+}
+
+.logo-lockup {
+ display:flex;
+ align-items:center;
+ gap:12px;
+}
+
+.logo-lockup img {
+ width:62px;
+ height:62px;
+ object-fit:contain;
+ filter:drop-shadow(0 3px 12px #0003);
+}
+
+.logo-word {
+ font-family:"Playfair Display",serif;
+ font-size:25px;
+}
+
+nav {
+ display:flex;
+ gap:25px;
+ align-items:center;
+}
+
+nav a {
+ font-size:10px;
+ letter-spacing:.16em;
+ text-transform:uppercase;
+ transition:.3s;
+}
+
+nav a:hover {
+ color:#f0cbd7;
+}
+
+.nav-cta {
+ border:1px solid white;
+ padding:12px 17px;
+}
+
+.menu-btn {
+ display:none;
+ color:white;
+ background:none;
+ border:0;
+ font-size:26px;
+ cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+ min-height:780px;
+ display:flex;
+ align-items:center;
+ color:white;
+
+ background:
+ linear-gradient(90deg,rgba(19,15,17,.82),rgba(25,17,20,.28)),
+ url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=88")
+ center/cover;
+}
+
+.hero-content {
+ max-width:760px;
+ padding-top:80px;
+}
+
+.eyebrow {
+ font-size:10px;
+ letter-spacing:.32em;
+ text-transform:uppercase;
+}
+
+.hero h1 {
+ font:400 clamp(58px,9vw,112px)/.98 "Playfair Display",serif;
+ margin:26px 0;
+}
+
+.hero h1 em {
+ color:#e8bcca;
+}
+
+.hero p {
+ max-width:500px;
+ color:#f0e9ec;
+ font-size:15px;
+ line-height:1.9;
+}
+
+.actions {
+ display:flex;
+ gap:12px;
+ flex-wrap:wrap;
+ margin-top:30px;
+}
+
+.btn {
+ display:inline-flex;
+ justify-content:center;
+ align-items:center;
+ padding:15px 22px;
+ background:var(--rose);
+ border:1px solid var(--rose);
+ color:white;
+ text-transform:uppercase;
+ letter-spacing:.16em;
+ font-size:10px;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.btn:hover {
+ background:var(--rose-dark);
+ transform:translateY(-3px);
+}
+
+.btn.ghost {
+ background:transparent;
+ border-color:white;
+}
+
+/* COMMON SECTIONS */
+
+section {
+ padding:105px 0;
+}
+
+.section-label {
+ color:var(--rose-dark);
+ font-size:10px;
+ letter-spacing:.27em;
+ text-transform:uppercase;
+}
+
+.section-title {
+ font:400 clamp(40px,5.4vw,66px)/1.1 "Playfair Display",serif;
+ margin:15px 0 20px;
+}
+
+.intro {
+ max-width:640px;
+ color:var(--muted);
+ font-size:14px;
+ line-height:1.95;
+}
+
+.center {
+ text-align:center;
+}
+
+.center .intro {
+ margin:auto;
+}
+
+/* ABOUT */
+
+.about-grid {
+ display:grid;
+ grid-template-columns:.9fr 1.1fr;
+ gap:85px;
+ align-items:center;
+}
+
+.logo-panel {
+ min-height:420px;
+ background:#f0e4e8;
+ display:grid;
+ place-items:center;
+ padding:48px;
+ position:relative;
+}
+
+.logo-panel img {
+ width:min(75%,310px);
+ position:relative;
+ z-index:1;
+ filter:drop-shadow(0 12px 24px #5e34401c);
+}
+
+/* SERVICES */
+
+.services {
+ background:#f1e8eb;
+}
+
+.service-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:16px;
+ margin-top:48px;
+}
+
+.service-card {
+ background:white;
+ padding:32px 28px;
+ min-height:220px;
+ transition:.3s;
+}
+
+.service-card:hover {
+ transform:translateY(-7px);
+ box-shadow:0 18px 35px #54354112;
+}
+
+.service-no {
+ font:italic 26px "Playfair Display",serif;
+ color:var(--rose-dark);
+}
+
+.service-card h3 {
+ font:400 25px "Playfair Display",serif;
+ margin:24px 0 10px;
+}
+
+.service-card p {
+ font-size:12px;
+ line-height:1.8;
+ color:var(--muted);
+}
+
+/* WHY REEL SPOT */
+
+.why-section {
+ background:#fff;
+}
+
+.why-grid {
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:15px;
+ margin-top:45px;
+}
+
+.why-card {
+ padding:30px 22px;
+ border:1px solid #eadde2;
+ transition:.3s;
+}
+
+.why-card:hover {
+ background:#f7eff2;
+ transform:translateY(-5px);
+}
+
+.why-card span {
+ font:italic 25px "Playfair Display",serif;
+ color:var(--rose-dark);
+}
+
+.why-card h3 {
+ font:400 22px "Playfair Display",serif;
+ margin:22px 0 12px;
+}
+
+.why-card p {
+ color:var(--muted);
+ font-size:12px;
+ line-height:1.8;
+}
+
+/* OUR PROCESS */
+
+.process {
+ background:#f1e8eb;
+}
+
+.process-grid {
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:20px;
+ margin-top:50px;
+}
+
+.process-card {
+ border-top:1px solid var(--rose-dark);
+ padding-top:22px;
+}
+
+.process-card span {
+ font:italic 32px "Playfair Display",serif;
+ color:var(--rose-dark);
+}
+
+.process-card h3 {
+ font:400 24px "Playfair Display",serif;
+ margin:18px 0 10px;
+}
+
+.process-card p {
+ color:var(--muted);
+ font-size:12px;
+ line-height:1.8;
+}
+
+/* PORTFOLIO */
+
+.portfolio {
+ background:#211b1e;
+ color:white;
+}
+
+.portfolio .section-label {
+ color:#e3b7c5;
+}
+
+.portfolio .intro {
+ color:#c8bbc0;
+}
+
+.portfolio-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:16px;
+ margin-top:45px;
+}
+
+.portfolio-tile {
+ min-height:360px;
+ display:flex;
+ align-items:end;
+ padding:26px;
+
+ background:
+ linear-gradient(0deg,#1b1419d9,transparent 65%),
+ url("emotions.jpg")
+ center/cover;
+
+ transition:.3s;
+}
+
+.portfolio-tile:nth-child(2) {
+ background-image:
+ linear-gradient(0deg,#1b1419d9,transparent 65%),
+ url("varmala.jpg");
+}
+
+.portfolio-tile:nth-child(3) {
+ background-image:
+ linear-gradient(0deg,#1b1419d9,transparent 65%),
+ url("Bts.jpg");
+}
+
+.portfolio-tile:hover {
+ transform:scale(1.015);
+}
+
+.portfolio-tile h3 {
+ font:400 29px "Playfair Display",serif;
+ margin-top:8px;
+}
+
+.portfolio-tile small {
+ font-size:9px;
+ letter-spacing:.2em;
+ text-transform:uppercase;
+ color:#e6bdca;
+}
+
+/* TESTIMONIALS */
+
+.testimonials {
+ background:#fff;
+}
+
+.testimonial-box {
+ max-width:750px;
+ margin:45px auto 0;
+ padding:45px 30px;
+ background:#f7eff2;
+ text-align:center;
+}
+
+.testimonial-box h3 {
+ font:400 27px "Playfair Display",serif;
+ margin-bottom:15px;
+}
+
+.testimonial-box p {
+ font-size:13px;
+ color:var(--muted);
+ line-height:1.9;
+}
+
+/* LOCATIONS */
+
+.locations {
+ background:#f8f2f4;
+}
+
+.location-list {
+ display:flex;
+ justify-content:center;
+ gap:14px;
+ flex-wrap:wrap;
+ margin-top:35px;
+}
+
+.location {
+ border:1px solid #d9bdc7;
+ padding:17px 30px;
+ font:400 22px "Playfair Display",serif;
+}
+
+/* BOOKING FORM */
+
+.booking {
+ background:#fff;
+}
+
+.booking-wrapper {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:60px;
+ align-items:start;
+ margin-top:45px;
+}
+
+.booking-info {
+ background:#f1e8eb;
+ padding:35px;
+}
+
+.booking-info h3 {
+ font:400 32px "Playfair Display",serif;
+ margin-bottom:18px;
+}
+
+.booking-info p {
+ color:var(--muted);
+ font-size:13px;
+ line-height:1.9;
+}
+
+.booking-form {
+ display:grid;
+ gap:15px;
+}
+
+.booking-form input,
+.booking-form textarea,
+.booking-form select {
+ width:100%;
+ padding:16px;
+ border:1px solid #e3d5da;
+ background:#faf7f6;
+ outline:none;
+ font-size:13px;
+ color:var(--ink);
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus,
+.booking-form select:focus {
+ border-color:var(--rose-dark);
+}
+
+.booking-form textarea {
+ min-height:120px;
+ resize:vertical;
+}
+
+.booking-form button {
+ width:100%;
+}
+
+/* FAQ */
+
+.faq {
+ background:#f1e8eb;
+}
+
+.faq-list {
+ max-width:800px;
+ margin:45px auto 0;
+}
+
+.faq-item {
+ background:white;
+ margin-bottom:12px;
+ padding:20px 24px;
+}
+
+.faq-item summary {
+ cursor:pointer;
+ font:400 19px "Playfair Display",serif;
+}
+
+.faq-item p {
+ color:var(--muted);
+ font-size:13px;
+ line-height:1.8;
+ margin-top:15px;
+}
+
+/* INSTAGRAM */
+
+.instagram-section {
+ background:#211b1e;
+ color:white;
+ text-align:center;
+}
+
+.instagram-section .section-label {
+ color:#e3b7c5;
+}
+
+.instagram-section .intro {
+ color:#c8bbc0;
+ margin:auto;
+}
+
+.instagram-section .btn {
+ margin-top:25px;
+}
+
+/* CONTACT */
+
+.contact {
+ background:var(--rose);
+ color:white;
+ text-align:center;
+}
+
+.contact .section-label {
+ color:white;
+}
+
+.contact .intro {
+ color:white;
+ margin:auto;
+}
+
+.contact .btn {
+ background:white;
+ color:var(--rose-dark);
+ border-color:white;
+}
+
+/* FOOTER */
+
+footer {
+ background:#1e191c;
+ color:white;
+ padding:30px 0;
+}
+
+.footer-inner {
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+ flex-wrap:wrap;
+}
+
+.footer-brand {
+ font:24px "Playfair Display",serif;
+}
+
+.footer-note {
+ font-size:10px;
+ color:#bcaeb4;
+}
+
+.footer-links {
+ display:flex;
+ gap:20px;
+ font-size:10px;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float {
+ position:fixed;
+ right:22px;
+ bottom:22px;
+ width:58px;
+ height:58px;
+ border-radius:50%;
+ background:#25D366;
+ color:white;
+ display:grid;
+ place-items:center;
+ font-size:25px;
+ z-index:999;
+ box-shadow:0 5px 20px #0003;
+ transition:.3s;
+}
+
+.whatsapp-float:hover {
+ transform:scale(1.1);
+}
+
+/* ANIMATIONS */
+
+.reveal {
+ opacity:0;
+ transform:translateY(28px);
+ transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.visible {
+ opacity:1;
+ transform:translateY(0);
+}
+
+.delay-1 {
+ transition-delay:.12s;
+}
+
+.delay-2 {
+ transition-delay:.24s;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px) {
+
+ .why-grid {
+  grid-template-columns:repeat(2,1fr);
+ }
+
+ .process-grid {
+  grid-template-columns:repeat(2,1fr);
+ }
+
+}
+
+@media(max-width:800px) {
+
+ header {
+  height:72px;
+ }
+
+ .logo-lockup img {
+  width:52px;
+  height:52px;
+ }
+
+ .menu-btn {
+  display:block;
+ }
+
+ nav {
+  display:none;
+  position:absolute;
+  top:72px;
+  left:5%;
+  right:5%;
+  padding:22px;
+  background:#282025;
+  flex-direction:column;
+  align-items:flex-start;
+ }
+
+ nav.open {
+  display:flex;
+ }
+
+ .hero {
+  min-height:700px;
+ }
+
+ .about-grid {
+  grid-template-columns:1fr;
+  gap:38px;
+ }
+
+ .logo-panel {
+  min-height:300px;
+ }
+
+ .service-grid,
+ .portfolio-grid {
+  grid-template-columns:1fr;
+ }
+
+ .portfolio-tile {
+  min-height:310px;
+ }
+
+ .booking-wrapper {
+  grid-template-columns:1fr;
+  gap:30px;
+ }
+
+ section {
+  padding:75px 0;
+ }
+
+ .footer-inner {
+  justify-content:center;
+  text-align:center;
+  flex-direction:column;
+ }
+
+}
+
+@media(max-width:500px) {
+
+ .why-grid,
+ .process-grid {
+  grid-template-columns:1fr;
+ }
+
+ .hero h1 {
+  font-size:58px;
+ }
+
+ .testimonial-box {
+  padding:30px 20px;
+ }
+
+ .location {
+  width:100%;
+ }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+ .reveal {
+  opacity:1;
+  transform:none;
+  transition:none;
+ }
+
+ html {
+  scroll-behavior:auto;
+ }
+
+}
+/* FIX: CONTENT VISIBILITY */
+
+.reveal {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+.reveal.active {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+ <div class="container footer-inner">
+
+  <a href="#home" class="logo-lockup">
+   <img src="reel-spot-logo-transparent.png" alt="Reel Spot Logo">
+   <span class="logo-word">REEL SPOT</span>
+  </a>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+
+  <nav id="navMenu">
+   <a href="#about">Our Story</a>
+   <a href="#services">Services</a>
+   <a href="#portfolio">Portfolio</a>
+   <a href="#why">Why Us</a>
+   <a href="#locations">Locations</a>
+   <a href="#booking" class="nav-cta">Book Your Date</a>
+  </nav>
+
+ </div>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+ <div class="container">
+
+  <div class="hero-content reveal">
+
+   <div class="eyebrow">
+    WEDDING CONTENT CREATION
+   </div>
+
+   <h1>
+    Your moments.<br>
+    <em>In motion.</em>
+   </h1>
+
+   <p>
+    We turn your wedding celebrations into timeless digital
+    memories through creative storytelling, cinematic reels
+    and meaningful moments.
+   </p>
+
+   <div class="actions">
+
+    <a href="#portfolio" class="btn">
+     Explore Our Work
+    </a>
+
+    <a href="#booking" class="btn ghost">
+     Book Your Date
+    </a>
+
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+ <div class="container about-grid">
+
+  <div class="logo-panel reveal">
+
+   <img src="reel-spot-logo-transparent.png"
+        alt="Reel Spot Brand Logo">
+
+  </div>
+
+  <div class="reveal">
+
+   <div class="section-label">
+    OUR STORY
+   </div>
+
+   <h2 class="section-title">
+    Every celebration<br>
+    deserves a story.
+   </h2>
+
+   <p class="intro">
+    At Reel Spot, we believe weddings are made of moments
+    that deserve to be remembered beyond photographs.
+
+    From emotional rituals to spontaneous celebrations,
+    we capture the essence of your wedding and transform
+    it into engaging, beautiful content.
+    <br><br>
+
+    Our approach combines creativity, storytelling and
+    social-first content to make your special moments
+    unforgettable.
+   </p>
+
+   <div class="actions">
+
+    <a href="#services" class="btn">
+     Discover Our Services
+    </a>
+
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- SERVICES SECTION -->
+
+<section class="services" id="services">
+
+ <div class="container">
+
+  <div class="center reveal">
+
+   <div class="section-label">
+    WHAT WE CREATE
+   </div>
+
+   <h2 class="section-title">
+    Our Services
+   </h2>
+
+   <p class="intro">
+    Creative wedding content designed to capture
+    every emotion, celebration and unforgettable detail.
+   </p>
+
+  </div>
+
+
+  <div class="service-grid">
+
+   <div class="service-card reveal">
+
+    <span class="service-no">01</span>
+
+    <h3>Traditional Reels</h3>
+
+    <p>
+     Beautifully crafted wedding highlights capturing
+     rituals, emotions and meaningful moments.
+    </p>
+
+   </div>
+
+
+   <div class="service-card reveal delay-1">
+
+    <span class="service-no">02</span>
+
+    <h3>Trending Reels</h3>
+
+    <p>
+     Creative and engaging Instagram reels inspired
+     by trending formats and wedding moments.
+    </p>
+
+   </div>
+
+
+   <div class="service-card reveal delay-2">
+
+    <span class="service-no">03</span>
+
+    <h3>Behind The Scenes</h3>
+
+    <p>
+     Real, candid and fun moments from preparations,
+     celebrations and everything in between.
+    </p>
+
+   </div>
+
+
+   <div class="service-card reveal">
+
+    <span class="service-no">04</span>
+
+    <h3>Couple Content</h3>
+
+    <p>
+     Specially curated content celebrating the couple
+     and their journey together.
+    </p>
+
+   </div>
+
+
+   <div class="service-card reveal delay-1">
+
+    <span class="service-no">05</span>
+
+    <h3>Same-Day Edits</h3>
+
+    <p>
+     Selected wedding moments edited and delivered
+     quickly so you can relive and share them.
+    </p>
+
+   </div>
+
+
+   <div class="service-card reveal delay-2">
+
+    <span class="service-no">06</span>
+
+    <h3>Social Page Handling</h3>
+
+    <p>
+     Couple Instagram page setup, reel posting,
+     highlights and wedding content management.
+    </p>
+
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- WHY REEL SPOT -->
+
+<section class="why-section" id="why">
+
+ <div class="container">
+
+  <div class="center reveal">
+
+   <div class="section-label">
+    THE REEL SPOT EXPERIENCE
+   </div>
+
+   <h2 class="section-title">
+    Why Choose Reel Spot?
+   </h2>
+
+   <p class="intro">
+    More than just creating reels, we focus on
+    capturing the experience behind every celebration.
+   </p>
+
+  </div>
+
+
+  <div class="why-grid">
+
+   <div class="why-card reveal">
+
+    <span>01</span>
+
+    <h3>Creative Storytelling</h3>
+
+    <p>
+     Every wedding has a different story.
+     We focus on capturing its unique emotions.
+    </p>
+
+   </div>
+
+
+   <div class="why-card reveal delay-1">
+
+    <span>02</span>
+
+    <h3>Quick Delivery</h3>
+
+    <p>
+     Selected content is edited and delivered
+     quickly for sharing your special moments.
+    </p>
+
+   </div>
+
+
+   <div class="why-card reveal delay-2">
+
+    <span>03</span>
+
+    <h3>Social-First Content</h3>
+
+    <p>
+     Content created with Instagram trends,
+     engagement and visual appeal in mind.
+    </p>
+
+   </div>
+
+
+   <div class="why-card reveal">
+
+    <span>04</span>
+
+    <h3>Couple Page Support</h3>
+
+    <p>
+     Support with couple Instagram page,
+     posting and wedding highlights.
+    </p>
+
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- OUR PROCESS -->
+
+<section class="process" id="process">
+
+ <div class="container">
+
+  <div class="center reveal">
+
+   <div class="section-label">
+    HOW WE WORK
+   </div>
+
+   <h2 class="section-title">
+    From Moments to Memories.
+   </h2>
+
+   <p class="intro">
+    A simple process to make your wedding
+    content experience smooth and memorable.
+   </p>
+
+  </div>
+
+
+  <div class="process-grid">
+
+   <div class="process-card reveal">
+
+    <span>01</span>
+
+    <h3>Connect</h3>
+
+    <p>
+     Get in touch with us and share your wedding
+     dates, events and content requirements.
+    </p>
+
+   </div>
+
+
+   <div class="process-card reveal delay-1">
+
+    <span>02</span>
+
+    <h3>Plan</h3>
+
+    <p>
+     We discuss the shoot schedule, content
+     requirements and creative direction.
+    </p>
+
+   </div>
+
+
+   <div class="process-card reveal delay-2">
+
+    <span>03</span>
+
+    <h3>Create</h3>
+
+    <p>
+     We capture the celebrations and create
+     engaging wedding content.
+    </p>
+
+   </div>
+
+
+   <div class="process-card reveal">
+
+    <span>04</span>
+
+    <h3>Relive</h3>
+
+    <p>
+     Receive your edited content and relive
+     the beautiful moments of your wedding.
+    </p>
+
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+
+<section class="portfolio" id="portfolio">
+
+ <div class="container">
+
+  <div class="reveal">
+
+   <div class="section-label">
+    OUR CREATIVE WORLD
+   </div>
+
+   <h2 class="section-title">
+    Moments We Capture.
+   </h2>
+
+   <p class="intro">
+    A glimpse into the emotions, celebrations
+    and stories we love creating.
+   </p>
+
+  </div>
+
+
+  <div class="portfolio-grid">
+
+   <a href="https://www.instagram.com/reel_spot_/"
+      target="_blank"
+      class="portfolio-tile reveal">
+
+    <div>
+
+     <small>01 / EMOTIONS</small>
+
+     <h3>Traditional & Emotions</h3>
+
+    </div>
+
+   </a>
+
+
+   <a href="https://www.instagram.com/reel_spot_/"
+      target="_blank"
+      class="portfolio-tile reveal delay-1">
+
+    <div>
+
+     <small>02 / CELEBRATIONS</small>
+
+     <h3>Wedding Highlights</h3>
+
+    </div>
+
+   </a>
+
+
+   <a href="https://www.instagram.com/reel_spot_/"
+      target="_blank"
+      class="portfolio-tile reveal delay-2">
+
+    <div>
+
+     <small>03 / BEHIND THE SCENES</small>
+
+     <h3>Real Moments</h3>
+
+    </div>
+
+   </a>
+
+  </div>
+
+
+  <div class="center" style="margin-top:40px;">
+
+   <a href="https://www.instagram.com/reel_spot_/"
+      target="_blank"
+      class="btn">
+
+    View Our Instagram
+
+   </a>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials" id="testimonials">
+
+ <div class="container">
+
+  <div class="center reveal">
+
+   <div class="section-label">
+    CLIENT EXPERIENCE
+   </div>
+
+   <h2 class="section-title">
+    Your Story Matters.
+   </h2>
+
+   <p class="intro">
+    Every wedding is a new story and every
+    celebration deserves attention.
+   </p>
+
+  </div>
+
+
+  <div class="testimonial-box reveal">
+
+   <h3>
+    Your Experience Could Be Here.
+   </h3>
+
+   <p>
+    We would love to showcase genuine experiences
+    and feedback from the couples who trust Reel Spot
+    with their special celebrations.
+   </p>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- LOCATIONS -->
+
+<section class="locations" id="locations">
+
+ <div class="container">
+
+  <div class="center reveal">
+
+   <div class="section-label">
+    WHERE WE CREATE
+   </div>
+
+   <h2 class="section-title">
+    Our Locations
+   </h2>
+
+   <p class="intro">
+    Bringing wedding stories to life across
+    beautiful destinations.
+   </p>
+
+
+   <div class="location-list">
+
+    <div class="location">Mount Abu</div>
+
+    <div class="location">Jaipur</div>
+
+    <div class="location">Udaipur</div>
+
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- BOOKING FORM -->
+
+<section class="booking" id="booking">
+
+ <div class="container">
+
+  <div class="center reveal">
+
+   <div class="section-label">
+    LET'S CREATE SOMETHING SPECIAL
+   </div>
+
+   <h2 class="section-title">
+    Book Your Wedding Date.
+   </h2>
+
+   <p class="intro">
+    Tell us about your upcoming celebration.
+    Let's discuss how we can capture your moments.
+   </p>
+
+  </div>
+
+
+  <div class="booking-wrapper">
+
+   <div class="booking-info reveal">
+
+    <h3>
+     Let's Make Your<br>
+     Moments Memorable.
+    </h3>
+
+    <p>
+     Planning a wedding or special celebration?
+
+     Share your details with us and our team
+     will connect with you to discuss your
+     content requirements.
+     <br><br>
+
+     Whether it's traditional wedding reels,
+     trending content or complete couple
+     Instagram page handling, we are here
+     to help you create memories.
+    </p>
+
+    <br>
+
+    <p>
+     <strong>Instagram:</strong> @reel_spot_
+     <br><br>
+
+     <strong>Phone:</strong> +91 8003284670
+     <br><br>
+
+     <strong>Phone:</strong> +91 8690822662
+    </p>
+
+   </div>
+
+
+   <form class="booking-form reveal"
+         id="bookingForm">
+
+    <input
+     type="text"
+     id="clientName"
+     placeholder="Your Full Name"
+     required
+    >
+
+    <input
+     type="tel"
+     id="clientPhone"
+     placeholder="Your Phone Number"
+     pattern="[0-9+\-\s]{10,15}"
+     required
+    >
+
+    <input
+     type="date"
+     id="weddingDate"
+     required
+    >
+
+    <input
+     type="text"
+     id="weddingLocation"
+     placeholder="Wedding Location"
+     required
+    >
+
+    <select id="eventType" required>
+
+     <option value="">Select Event Type</option>
+
+     <option>Wedding</option>
+
+     <option>Engagement</option>
+
+     <option>Pre-Wedding</option>
+
+     <option>Birthday</option>
+
+     <option>Other Event</option>
+
+    </select>
+
+
+    <textarea
+     id="eventDetails"
+     placeholder="Tell us about your event and requirements..."
+    ></textarea>
+
+
+    <button type="submit" class="btn">
+
+     Send Booking Inquiry
+
+    </button>
+
+   </form>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section class="faq" id="faq">
+
+ <div class="container">
+
+  <div class="center reveal">
+
+   <div class="section-label">
+    HAVE QUESTIONS?
+   </div>
+
+   <h2 class="section-title">
+    Frequently Asked Questions.
+   </h2>
+
+   <p class="intro">
+    Some things you might want to know
+    before booking Reel Spot.
+   </p>
+
+  </div>
+
+
+  <div class="faq-list">
+
+   <details class="faq-item reveal">
+
+    <summary>
+     How can I book Reel Spot?
+    </summary>
+
+    <p>
+     Fill out our booking inquiry form or contact
+     us directly through WhatsApp or Instagram.
+    </p>
+
+   </details>
+
+
+   <details class="faq-item reveal">
+
+    <summary>
+     Do you provide same-day reel delivery?
+    </summary>
+
+    <p>
+     Yes. Same-day editing and delivery can be
+     included depending on the selected package
+     and agreed requirements.
+    </p>
+
+   </details>
+
+
+   <details class="faq-item reveal">
+
+    <summary>
+     Do you travel for outstation weddings?
+    </summary>
+
+    <p>
+     Yes. We take bookings for selected
+     outstation wedding destinations.
+     Travel and accommodation arrangements
+     are discussed during booking.
+    </p>
+
+   </details>
+
+
+   <details class="faq-item reveal">
+
+    <summary>
+     Do you manage the couple's Instagram page?
+    </summary>
+
+    <p>
+     Instagram page setup, reel posting,
+     highlights and content handling can
+     be included as per the selected package.
+    </p>
+
+   </details>
+
+
+   <details class="faq-item reveal">
+
+    <summary>
+     How early should we book?
+    </summary>
+
+    <p>
+     We recommend contacting us as early as
+     possible so we can check availability
+     and discuss your wedding requirements.
+    </p>
+
+   </details>
+
+
+   <details class="faq-item reveal">
+
+    <summary>
+     Can we customise our package?
+    </summary>
+
+    <p>
+     Yes. You can discuss your event schedule,
+     reel requirements and other services with
+     our team to plan a suitable package.
+    </p>
+
+   </details>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- INSTAGRAM SECTION -->
+
+<section class="instagram-section">
+
+ <div class="container reveal">
+
+  <div class="section-label">
+   FOLLOW OUR JOURNEY
+  </div>
+
+  <h2 class="section-title">
+   Stay Connected.
+  </h2>
+
+  <p class="intro">
+   Explore our creative work, wedding stories
+   and latest content on Instagram.
+  </p>
+
+  <a href="https://www.instagram.com/reel_spot_/"
+     target="_blank"
+     class="btn">
+
+   Follow @reel_spot_
+
+  </a>
+
+ </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+ <div class="container reveal">
+
+  <div class="section-label">
+   LET'S TALK
+  </div>
+
+  <h2 class="section-title">
+   Your Celebration.<br>
+   Our Creativity.
+  </h2>
+
+  <p class="intro">
+   Have a wedding coming up?
+   Let's create something unforgettable together.
+  </p>
+
+  <div class="actions"
+       style="justify-content:center;">
+
+   <a href="https://wa.me/918003284670"
+      target="_blank"
+      class="btn">
+
+    WhatsApp Us
+
+   </a>
+
+   <a href="https://www.instagram.com/reel_spot_/"
+      target="_blank"
+      class="btn ghost">
+
+    Instagram
+
+   </a>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+ <div class="container footer-inner">
+
+  <div class="footer-brand">
+   REEL SPOT
+  </div>
+
+  <div class="footer-note">
+   © <span id="year"></span> REEL SPOT.
+   All Rights Reserved.
+  </div>
+
+  <div class="footer-links">
+
+   <a href="#home">Home</a>
+
+   <a href="#services">Services</a>
+
+   <a href="#booking">Book Now</a>
+
+   <a href="#contact">Contact</a>
+
+   <a href="mailto:reelspot.in@gmail.com">
+    reelspot.in@gmail.com
+</a>
+
+  </div>
+
+ </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a href="https://wa.me/918003284670"
+   target="_blank"
+   class="whatsapp-float"
+   aria-label="Chat on WhatsApp">
+
+ ☎
+
+</a>
+<!-- =========================
+     PART 3: JAVASCRIPT
+========================= -->
+
+<script>
+
+// 1. AUTO UPDATE FOOTER YEAR
+document.getElementById("year").textContent = new Date().getFullYear();
+
+
+// 2. MOBILE MENU
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+
+if (menuBtn && navMenu) {
+
+    menuBtn.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+        menuBtn.classList.toggle("active");
+    });
+
+    // Close menu after clicking any navigation link
+    navMenu.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("active");
+            menuBtn.classList.remove("active");
+        });
+    });
+}
+
+
+// 3. SCROLL REVEAL ANIMATION
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+                observer.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+    revealElements.forEach(element => {
+        revealObserver.observe(element);
+    });
+
+} else {
+
+    revealElements.forEach(element => {
+        element.classList.add("active");
+    });
+
+}
+
+
+// 4. SET MINIMUM WEDDING DATE
+const weddingDateInput = document.getElementById("weddingDate");
+
+if (weddingDateInput) {
+
+    const today = new Date();
+
+    const localDate =
+        today.getFullYear() + "-" +
+        String(today.getMonth() + 1).padStart(2, "0") + "-" +
+        String(today.getDate()).padStart(2, "0");
+
+    weddingDateInput.min = localDate;
+
+}
+
+
+// 5. BOOKING FORM - WHATSAPP INTEGRATION
+const bookingForm = document.querySelector("#booking form");
+
+if (bookingForm) {
+
+    bookingForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("clientName").value.trim();
+        const phone = document.getElementById("clientPhone").value.trim();
+        const date = document.getElementById("weddingDate").value;
+        const location = document.getElementById("weddingLocation").value.trim();
+        const eventType = document.getElementById("eventType").value;
+        const details = document.getElementById("eventDetails").value.trim();
+
+        // Phone number validation
+        if (!/^[0-9]{10}$/.test(phone)) {
+            alert("Please enter a valid 10-digit mobile number.");
+            return;
+        }
+
+        const message =
+`Hello REEL SPOT!
+
+I am interested in booking your wedding content creation services.
+
+Name: ${name}
+Phone: ${phone}
+Wedding Date: ${date}
+Location: ${location}
+Event Type: ${eventType}
+
+Additional Details:
+${details}
+
+Please share your packages and availability.
+
+Thank you!`;
+
+        const whatsappURL =
+            "https://wa.me/918003284670?text=" +
+            encodeURIComponent(message);
+
+        window.open(whatsappURL, "_blank");
+
+    });
+
+}
+
+
+// 6. SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+    anchor.addEventListener("click", function(event) {
+
+        const target = document.querySelector(this.getAttribute("href"));
+
+        if (target) {
+
+            event.preventDefault();
+
+            target.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
