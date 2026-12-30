@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#bd899c">
@@ -42,10 +44,7 @@ a {
  color:inherit;
 }
 
-button,
-input,
-textarea,
-select {
+button,input,textarea,select {
  font-family:inherit;
 }
 
@@ -331,7 +330,7 @@ section {
  line-height:1.8;
 }
 
-/* OUR PROCESS */
+/* PROCESS */
 
 .process {
  background:#f1e8eb;
@@ -474,7 +473,7 @@ section {
  font:400 22px "Playfair Display",serif;
 }
 
-/* BOOKING FORM */
+/* BOOKING */
 
 .booking {
  background:#fff;
@@ -534,6 +533,54 @@ section {
 
 .booking-form button {
  width:100%;
+}
+
+/* EVENT SCHEDULE */
+
+.event-schedule {
+ display:grid;
+ gap:12px;
+}
+
+.event-schedule h3 {
+ font:400 27px "Playfair Display",serif;
+}
+
+.event-schedule p {
+ font-size:12px;
+ color:var(--muted);
+ line-height:1.7;
+}
+
+.event-card {
+ display:grid;
+ gap:10px;
+ padding:18px;
+ background:#f7eff2;
+ border:1px solid #e3d5da;
+ position:relative;
+}
+
+.event-card input {
+ width:100%;
+ padding:15px;
+ border:1px solid #e3d5da;
+ background:white;
+ color:var(--ink);
+ font-size:13px;
+}
+
+.remove-event {
+ background:#986477;
+ color:white;
+ border:none;
+ padding:12px;
+ cursor:pointer;
+ font-size:12px;
+}
+
+.remove-event:hover {
+ background:#704657;
 }
 
 /* FAQ */
@@ -637,6 +684,7 @@ footer {
 .footer-links {
  display:flex;
  gap:20px;
+ flex-wrap:wrap;
  font-size:10px;
 }
 
@@ -671,7 +719,7 @@ footer {
  transition:opacity .8s ease,transform .8s ease;
 }
 
-.reveal.visible {
+.reveal.active {
  opacity:1;
  transform:translateY(0);
 }
@@ -688,10 +736,7 @@ footer {
 
 @media(max-width:1000px) {
 
- .why-grid {
-  grid-template-columns:repeat(2,1fr);
- }
-
+ .why-grid,
  .process-grid {
   grid-template-columns:repeat(2,1fr);
  }
@@ -785,6 +830,7 @@ footer {
 
  .location {
   width:100%;
+  text-align:center;
  }
 
 }
@@ -802,50 +848,54 @@ footer {
  }
 
 }
-/* FIX: CONTENT VISIBILITY */
-
-.reveal {
-    opacity: 1 !important;
-    visibility: visible !important;
-    transform: none !important;
-}
-
-.reveal.active {
-    opacity: 1 !important;
-    visibility: visible !important;
-    transform: none !important;
-}
 
 </style>
+
 </head>
+
 <body>
 
 <!-- NAVBAR -->
 
 <header>
+
  <div class="container footer-inner">
 
   <a href="#home" class="logo-lockup">
-   <img src="reel-spot-logo-transparent.png" alt="Reel Spot Logo">
+
+   <img src="reel-spot-logo-transparent.png"
+        alt="Reel Spot Logo">
+
    <span class="logo-word">REEL SPOT</span>
+
   </a>
 
-  <button class="menu-btn" id="menuBtn">☰</button>
+  <button class="menu-btn"
+          id="menuBtn"
+          type="button"
+          aria-label="Toggle navigation">
+
+   ☰
+
+  </button>
 
   <nav id="navMenu">
+
    <a href="#about">Our Story</a>
    <a href="#services">Services</a>
    <a href="#portfolio">Portfolio</a>
    <a href="#why">Why Us</a>
    <a href="#locations">Locations</a>
    <a href="#booking" class="nav-cta">Book Your Date</a>
+
   </nav>
 
  </div>
+
 </header>
 
 
-<!-- HERO SECTION -->
+<!-- HERO -->
 
 <section class="hero" id="home">
 
@@ -887,7 +937,7 @@ footer {
 </section>
 
 
-<!-- ABOUT SECTION -->
+<!-- ABOUT -->
 
 <section id="about">
 
@@ -918,6 +968,7 @@ footer {
     From emotional rituals to spontaneous celebrations,
     we capture the essence of your wedding and transform
     it into engaging, beautiful content.
+
     <br><br>
 
     Our approach combines creativity, storytelling and
@@ -940,7 +991,7 @@ footer {
 </section>
 
 
-<!-- SERVICES SECTION -->
+<!-- SERVICES -->
 
 <section class="services" id="services">
 
@@ -963,7 +1014,6 @@ footer {
 
   </div>
 
-
   <div class="service-grid">
 
    <div class="service-card reveal">
@@ -979,7 +1029,6 @@ footer {
 
    </div>
 
-
    <div class="service-card reveal delay-1">
 
     <span class="service-no">02</span>
@@ -992,7 +1041,6 @@ footer {
     </p>
 
    </div>
-
 
    <div class="service-card reveal delay-2">
 
@@ -1007,7 +1055,6 @@ footer {
 
    </div>
 
-
    <div class="service-card reveal">
 
     <span class="service-no">04</span>
@@ -1021,7 +1068,6 @@ footer {
 
    </div>
 
-
    <div class="service-card reveal delay-1">
 
     <span class="service-no">05</span>
@@ -1034,7 +1080,6 @@ footer {
     </p>
 
    </div>
-
 
    <div class="service-card reveal delay-2">
 
@@ -1079,7 +1124,6 @@ footer {
 
   </div>
 
-
   <div class="why-grid">
 
    <div class="why-card reveal">
@@ -1095,7 +1139,6 @@ footer {
 
    </div>
 
-
    <div class="why-card reveal delay-1">
 
     <span>02</span>
@@ -1109,7 +1152,6 @@ footer {
 
    </div>
 
-
    <div class="why-card reveal delay-2">
 
     <span>03</span>
@@ -1122,7 +1164,6 @@ footer {
     </p>
 
    </div>
-
 
    <div class="why-card reveal">
 
@@ -1144,7 +1185,7 @@ footer {
 </section>
 
 
-<!-- OUR PROCESS -->
+<!-- PROCESS -->
 
 <section class="process" id="process">
 
@@ -1167,7 +1208,6 @@ footer {
 
   </div>
 
-
   <div class="process-grid">
 
    <div class="process-card reveal">
@@ -1183,7 +1223,6 @@ footer {
 
    </div>
 
-
    <div class="process-card reveal delay-1">
 
     <span>02</span>
@@ -1197,7 +1236,6 @@ footer {
 
    </div>
 
-
    <div class="process-card reveal delay-2">
 
     <span>03</span>
@@ -1210,7 +1248,6 @@ footer {
     </p>
 
    </div>
-
 
    <div class="process-card reveal">
 
@@ -1255,11 +1292,11 @@ footer {
 
   </div>
 
-
   <div class="portfolio-grid">
 
    <a href="https://www.instagram.com/reel_spot_/"
       target="_blank"
+      rel="noopener"
       class="portfolio-tile reveal">
 
     <div>
@@ -1272,9 +1309,9 @@ footer {
 
    </a>
 
-
    <a href="https://www.instagram.com/reel_spot_/"
       target="_blank"
+      rel="noopener"
       class="portfolio-tile reveal delay-1">
 
     <div>
@@ -1287,9 +1324,9 @@ footer {
 
    </a>
 
-
    <a href="https://www.instagram.com/reel_spot_/"
       target="_blank"
+      rel="noopener"
       class="portfolio-tile reveal delay-2">
 
     <div>
@@ -1304,11 +1341,11 @@ footer {
 
   </div>
 
-
   <div class="center" style="margin-top:40px;">
 
    <a href="https://www.instagram.com/reel_spot_/"
       target="_blank"
+      rel="noopener"
       class="btn">
 
     View Our Instagram
@@ -1344,7 +1381,6 @@ footer {
    </p>
 
   </div>
-
 
   <div class="testimonial-box reveal">
 
@@ -1386,13 +1422,10 @@ footer {
     beautiful destinations.
    </p>
 
-
    <div class="location-list">
 
     <div class="location">Mount Abu</div>
-
     <div class="location">Jaipur</div>
-
     <div class="location">Udaipur</div>
 
    </div>
@@ -1427,7 +1460,6 @@ footer {
 
   </div>
 
-
   <div class="booking-wrapper">
 
    <div class="booking-info reveal">
@@ -1443,6 +1475,7 @@ footer {
      Share your details with us and our team
      will connect with you to discuss your
      content requirements.
+
      <br><br>
 
      Whether it's traditional wedding reels,
@@ -1455,16 +1488,24 @@ footer {
 
     <p>
      <strong>Instagram:</strong> @reel_spot_
+
      <br><br>
 
      <strong>Phone:</strong> +91 8003284670
+
      <br><br>
 
      <strong>Phone:</strong> +91 8690822662
+
+     <br><br>
+
+     <strong>Email:</strong> reelspot.in@gmail.com
     </p>
 
    </div>
 
+
+   <!-- BOOKING FORM -->
 
    <form class="booking-form reveal"
          id="bookingForm">
@@ -1473,6 +1514,7 @@ footer {
      type="text"
      id="clientName"
      placeholder="Your Full Name"
+     autocomplete="name"
      required
     >
 
@@ -1481,37 +1523,68 @@ footer {
      id="clientPhone"
      placeholder="Your Phone Number"
      pattern="[0-9+\-\s]{10,15}"
-     required
-    >
-
-    <input
-     type="date"
-     id="weddingDate"
+     maxlength="15"
      required
     >
 
     <input
      type="text"
      id="weddingLocation"
-     placeholder="Wedding Location"
+     placeholder="Wedding City / Venue"
      required
     >
 
-    <select id="eventType" required>
 
-     <option value="">Select Event Type</option>
+    <!-- EVENT SCHEDULE -->
 
-     <option>Wedding</option>
+    <div class="event-schedule">
 
-     <option>Engagement</option>
+     <h3>Event Schedule</h3>
 
-     <option>Pre-Wedding</option>
+     <p>
+      Add all your wedding functions with their
+      respective dates and timings.
+     </p>
 
-     <option>Birthday</option>
+     <div id="eventList">
 
-     <option>Other Event</option>
+      <div class="event-card">
 
-    </select>
+       <input
+        type="text"
+        class="function-name"
+        placeholder="Function Name (e.g. Haldi)"
+        required
+       >
+
+       <input
+        type="date"
+        class="function-date"
+        required
+       >
+
+       <input
+        type="time"
+        class="function-time"
+        required
+       >
+
+      </div>
+
+     </div>
+
+     <button
+      type="button"
+      class="btn"
+      id="addEvent"
+      style="width:100%;"
+     >
+
+      + Add Another Function
+
+     </button>
+
+    </div>
 
 
     <textarea
@@ -1558,14 +1631,11 @@ footer {
 
   </div>
 
-
   <div class="faq-list">
 
    <details class="faq-item reveal">
 
-    <summary>
-     How can I book Reel Spot?
-    </summary>
+    <summary>How can I book Reel Spot?</summary>
 
     <p>
      Fill out our booking inquiry form or contact
@@ -1574,12 +1644,9 @@ footer {
 
    </details>
 
-
    <details class="faq-item reveal">
 
-    <summary>
-     Do you provide same-day reel delivery?
-    </summary>
+    <summary>Do you provide same-day reel delivery?</summary>
 
     <p>
      Yes. Same-day editing and delivery can be
@@ -1589,12 +1656,9 @@ footer {
 
    </details>
 
-
    <details class="faq-item reveal">
 
-    <summary>
-     Do you travel for outstation weddings?
-    </summary>
+    <summary>Do you travel for outstation weddings?</summary>
 
     <p>
      Yes. We take bookings for selected
@@ -1605,12 +1669,9 @@ footer {
 
    </details>
 
-
    <details class="faq-item reveal">
 
-    <summary>
-     Do you manage the couple's Instagram page?
-    </summary>
+    <summary>Do you manage the couple's Instagram page?</summary>
 
     <p>
      Instagram page setup, reel posting,
@@ -1620,12 +1681,9 @@ footer {
 
    </details>
 
-
    <details class="faq-item reveal">
 
-    <summary>
-     How early should we book?
-    </summary>
+    <summary>How early should we book?</summary>
 
     <p>
      We recommend contacting us as early as
@@ -1635,12 +1693,9 @@ footer {
 
    </details>
 
-
    <details class="faq-item reveal">
 
-    <summary>
-     Can we customise our package?
-    </summary>
+    <summary>Can we customise our package?</summary>
 
     <p>
      Yes. You can discuss your event schedule,
@@ -1657,7 +1712,7 @@ footer {
 </section>
 
 
-<!-- INSTAGRAM SECTION -->
+<!-- INSTAGRAM -->
 
 <section class="instagram-section">
 
@@ -1678,6 +1733,7 @@ footer {
 
   <a href="https://www.instagram.com/reel_spot_/"
      target="_blank"
+     rel="noopener"
      class="btn">
 
    Follow @reel_spot_
@@ -1689,7 +1745,7 @@ footer {
 </section>
 
 
-<!-- CONTACT SECTION -->
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
 
@@ -1714,6 +1770,7 @@ footer {
 
    <a href="https://wa.me/918003284670"
       target="_blank"
+      rel="noopener"
       class="btn">
 
     WhatsApp Us
@@ -1722,6 +1779,7 @@ footer {
 
    <a href="https://www.instagram.com/reel_spot_/"
       target="_blank"
+      rel="noopener"
       class="btn ghost">
 
     Instagram
@@ -1762,7 +1820,7 @@ footer {
 
    <a href="mailto:reelspot.in@gmail.com">
     reelspot.in@gmail.com
-</a>
+   </a>
 
   </div>
 
@@ -1775,80 +1833,120 @@ footer {
 
 <a href="https://wa.me/918003284670"
    target="_blank"
+   rel="noopener"
    class="whatsapp-float"
    aria-label="Chat on WhatsApp">
 
  ☎
 
 </a>
-<!-- =========================
-     PART 3: JAVASCRIPT
-========================= -->
+
+
+<!-- JAVASCRIPT -->
 
 <script>
 
-// 1. AUTO UPDATE FOOTER YEAR
-document.getElementById("year").textContent = new Date().getFullYear();
+/* 1. FOOTER YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
 
 
-// 2. MOBILE MENU
+/* 2. MOBILE MENU */
+
 const menuBtn = document.getElementById("menuBtn");
+
 const navMenu = document.getElementById("navMenu");
+
 
 if (menuBtn && navMenu) {
 
-    menuBtn.addEventListener("click", () => {
-        navMenu.classList.toggle("active");
+    menuBtn.addEventListener("click", function () {
+
+        navMenu.classList.toggle("open");
+
         menuBtn.classList.toggle("active");
+
     });
 
-    // Close menu after clicking any navigation link
-    navMenu.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", () => {
-            navMenu.classList.remove("active");
+
+    navMenu.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            navMenu.classList.remove("open");
+
             menuBtn.classList.remove("active");
+
         });
+
     });
+
 }
 
 
-// 3. SCROLL REVEAL ANIMATION
-const revealElements = document.querySelectorAll(".reveal");
+/* 3. SCROLL REVEAL */
+
+const revealElements =
+    document.querySelectorAll(".reveal");
+
 
 if ("IntersectionObserver" in window) {
 
-    const revealObserver = new IntersectionObserver((entries, observer) => {
+    const revealObserver = new IntersectionObserver(
 
-        entries.forEach(entry => {
+        function (entries, observer) {
 
-            if (entry.isIntersecting) {
-                entry.target.classList.add("active");
-                observer.unobserve(entry.target);
-            }
+            entries.forEach(function (entry) {
 
-        });
+                if (entry.isIntersecting) {
 
-    }, {
-        threshold: 0.15
-    });
+                    entry.target.classList.add("active");
 
-    revealElements.forEach(element => {
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+
+        {
+            threshold: 0.12
+        }
+
+    );
+
+
+    revealElements.forEach(function (element) {
+
         revealObserver.observe(element);
+
     });
 
 } else {
 
-    revealElements.forEach(element => {
+    revealElements.forEach(function (element) {
+
         element.classList.add("active");
+
     });
 
 }
 
 
-// 4. SET MINIMUM WEDDING DATE
-const weddingDateInput = document.getElementById("weddingDate");
+/* 4. EVENT SCHEDULE */
 
-if (weddingDateInput) {
+const eventList =
+    document.getElementById("eventList");
+
+const addEventBtn =
+    document.getElementById("addEvent");
+
+
+/* SET MINIMUM DATE */
+
+function setMinimumDate(input) {
 
     const today = new Date();
 
@@ -1857,85 +1955,362 @@ if (weddingDateInput) {
         String(today.getMonth() + 1).padStart(2, "0") + "-" +
         String(today.getDate()).padStart(2, "0");
 
-    weddingDateInput.min = localDate;
+    input.min = localDate;
 
 }
 
 
-// 5. BOOKING FORM - WHATSAPP INTEGRATION
-const bookingForm = document.querySelector("#booking form");
+document.querySelectorAll(".function-date").forEach(
+
+    function (input) {
+
+        setMinimumDate(input);
+
+    }
+
+);
+
+
+/* ADD NEW FUNCTION */
+
+if (addEventBtn && eventList) {
+
+    addEventBtn.addEventListener("click", function () {
+
+        const card = document.createElement("div");
+
+        card.className = "event-card";
+
+
+        card.innerHTML = `
+
+            <input
+                type="text"
+                class="function-name"
+                placeholder="Function Name (e.g. Haldi)"
+                required
+            >
+
+            <input
+                type="date"
+                class="function-date"
+                required
+            >
+
+            <input
+                type="time"
+                class="function-time"
+                required
+            >
+
+            <button
+                type="button"
+                class="remove-event"
+            >
+                Remove Function
+            </button>
+
+        `;
+
+
+        eventList.appendChild(card);
+
+
+        const dateInput =
+            card.querySelector(".function-date");
+
+        setMinimumDate(dateInput);
+
+    });
+
+
+    /* REMOVE FUNCTION */
+
+    eventList.addEventListener("click", function (e) {
+
+        if (e.target.classList.contains("remove-event")) {
+
+            const cards =
+                eventList.querySelectorAll(".event-card");
+
+
+            if (cards.length <= 1) {
+
+                alert("At least one function is required.");
+
+                return;
+
+            }
+
+
+            e.target.closest(".event-card").remove();
+
+        }
+
+    });
+
+}
+
+
+/* 5. BOOKING FORM */
+
+const bookingForm =
+    document.getElementById("bookingForm");
+
 
 if (bookingForm) {
 
-    bookingForm.addEventListener("submit", function(event) {
+    bookingForm.addEventListener("submit", function (e) {
 
-        event.preventDefault();
+        e.preventDefault();
 
-        const name = document.getElementById("clientName").value.trim();
-        const phone = document.getElementById("clientPhone").value.trim();
-        const date = document.getElementById("weddingDate").value;
-        const location = document.getElementById("weddingLocation").value.trim();
-        const eventType = document.getElementById("eventType").value;
-        const details = document.getElementById("eventDetails").value.trim();
 
-        // Phone number validation
-        if (!/^[0-9]{10}$/.test(phone)) {
-            alert("Please enter a valid 10-digit mobile number.");
+        /* CLIENT DETAILS */
+
+        const name =
+            document.getElementById("clientName").value.trim();
+
+        const phone =
+            document.getElementById("clientPhone").value.trim();
+
+        const location =
+            document.getElementById("weddingLocation").value.trim();
+
+        const details =
+            document.getElementById("eventDetails").value.trim();
+
+
+        /* PHONE VALIDATION */
+
+        const phoneDigits =
+            phone.replace(/\D/g, "");
+
+
+        if (
+            phoneDigits.length !== 10 &&
+            !(
+                phoneDigits.length === 12 &&
+                phoneDigits.startsWith("91")
+            )
+        ) {
+
+            alert("Please enter a valid mobile number.");
+
             return;
+
         }
 
+
+        /* FUNCTION VALIDATION */
+
+        const cards =
+            eventList.querySelectorAll(".event-card");
+
+
+        if (cards.length === 0) {
+
+            alert("Please add at least one wedding function.");
+
+            return;
+
+        }
+
+
+        const events = [];
+
+
+        for (const card of cards) {
+
+            const functionName =
+                card.querySelector(".function-name").value.trim();
+
+            const date =
+                card.querySelector(".function-date").value;
+
+            const time =
+                card.querySelector(".function-time").value;
+
+
+            if (!functionName || !date || !time) {
+
+                alert("Please complete all function details.");
+
+                return;
+
+            }
+
+
+            const selectedDate =
+                new Date(date + "T00:00:00");
+
+            const today = new Date();
+
+            today.setHours(0, 0, 0, 0);
+
+
+            if (selectedDate < today) {
+
+                alert("Please select a valid future date.");
+
+                return;
+
+            }
+
+
+            const formattedDate =
+                selectedDate.toLocaleDateString(
+
+                    "en-IN",
+
+                    {
+                        day: "2-digit",
+                        month: "long",
+                        year: "numeric"
+                    }
+
+                );
+
+
+            events.push(
+
+                `Function: ${functionName}
+Date: ${formattedDate}
+Time: ${time}`
+
+            );
+
+        }
+
+
+        /* BOOKING MESSAGE */
+
         const message =
+
 `Hello REEL SPOT!
 
 I am interested in booking your wedding content creation services.
 
-Name: ${name}
-Phone: ${phone}
-Wedding Date: ${date}
-Location: ${location}
-Event Type: ${eventType}
+CLIENT DETAILS:
 
-Additional Details:
-${details}
+Name: ${name}
+
+Phone: ${phone}
+
+Wedding Location: ${location}
+
+TOTAL FUNCTIONS: ${events.length}
+
+WEDDING FUNCTION DETAILS:
+
+${events.join("\n\n")}
+
+ADDITIONAL REQUIREMENTS:
+
+${details || "Not provided"}
 
 Please share your packages and availability.
 
 Thank you!`;
 
-        const whatsappURL =
-            "https://wa.me/918003284670?text=" +
+
+        const encodedMessage =
             encodeURIComponent(message);
 
-        window.open(whatsappURL, "_blank");
+
+        /* WHATSAPP NUMBERS */
+
+        const whatsappNumbers = [
+
+            "918003284670",
+
+            "918690822662"
+
+        ];
+
+
+        /* OPEN BOTH WHATSAPP CHATS */
+
+        const whatsappURL1 =
+            "https://wa.me/" +
+            whatsappNumbers[0] +
+            "?text=" +
+            encodedMessage;
+
+
+        const whatsappURL2 =
+            "https://wa.me/" +
+            whatsappNumbers[1] +
+            "?text=" +
+            encodedMessage;
+
+
+        /*
+        Open both tabs directly from the submit event.
+        Browser popup permission may be required.
+        */
+
+        const firstTab =
+            window.open(whatsappURL1, "_blank");
+
+
+        const secondTab =
+            window.open(whatsappURL2, "_blank");
+
+
+        if (!firstTab || !secondTab) {
+
+            alert(
+                "Your browser blocked a WhatsApp window. Please allow pop-ups for this website and try again."
+            );
+
+            return;
+
+        }
+
+
+        alert(
+            "Booking details are ready! Please press Send in both WhatsApp chats."
+        );
 
     });
 
 }
 
 
-// 6. SMOOTH SCROLL
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+/* 6. SMOOTH SCROLL */
 
-    anchor.addEventListener("click", function(event) {
+document.querySelectorAll('a[href^="#"]').forEach(
 
-        const target = document.querySelector(this.getAttribute("href"));
+    function (anchor) {
 
-        if (target) {
+        anchor.addEventListener("click", function (event) {
 
-            event.preventDefault();
+            const target =
+                document.querySelector(this.getAttribute("href"));
 
-            target.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
 
-        }
+            if (target) {
 
-    });
+                event.preventDefault();
 
-});
+                target.scrollIntoView({
+
+                    behavior: "smooth",
+
+                    block: "start"
+
+                });
+
+            }
+
+        });
+
+    }
+
+);
 
 </script>
 
 </body>
+
 </html>
